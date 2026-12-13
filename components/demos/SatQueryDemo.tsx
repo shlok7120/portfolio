@@ -59,7 +59,7 @@ export function SatQueryDemo() {
             type="button"
             aria-pressed={selected === index}
             onClick={() => choose(index)}
-            className="border border-line px-3 py-2 text-left text-sm hover:border-lime aria-pressed:border-lime"
+            className="border border-line px-3 py-2 text-left text-sm hover:border-accent aria-pressed:border-accent"
           >
             {question}
           </button>
@@ -68,14 +68,14 @@ export function SatQueryDemo() {
       <ol className="mt-4 space-y-1 font-mono text-xs">
         {query.steps.map((step, index) => (
           <li key={step} className={index < reached ? "text-ink" : "text-muted"}>
-            <span aria-hidden className={index < reached ? "text-lime" : ""}>
+            <span aria-hidden className={index < reached ? "text-accent" : ""}>
               {index < reached ? "■ " : "□ "}
             </span>
             {step}
           </li>
         ))}
       </ol>
-      <div aria-live="polite" className="mt-4 min-h-24 border-l-4 border-l-lime p-4">
+      <div aria-live="polite" className="mt-4 min-h-24 border-l-4 border-l-accent p-4">
         {finished && (
           <>
             <p className="font-display text-2xl">{query.verdict}</p>

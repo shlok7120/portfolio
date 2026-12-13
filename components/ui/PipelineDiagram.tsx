@@ -8,14 +8,14 @@ export function PipelineDiagram({ pipeline }: { pipeline: Pipeline }) {
         {pipeline.stages.map((stage, index) => (
           <li key={index} className="flex flex-1 flex-col gap-2 lg:flex-row lg:items-center">
             {index > 0 && (
-              <span aria-hidden className="text-center font-mono text-lime lg:px-1">
+              <span aria-hidden className="text-center font-mono text-accent lg:px-1">
                 <span className="lg:hidden">↓</span>
                 <span className="hidden lg:inline">→</span>
               </span>
             )}
             <div className="flex flex-1 flex-col gap-2 self-stretch">
               {stage.map((node) => (
-                <div key={node.label} className="flex-1 border border-line bg-carbon p-3">
+                <div key={node.label} className="flex-1 border border-line bg-paper p-3">
                   <p className="font-mono text-sm text-ink">{node.label}</p>
                   <p className="mt-1 text-sm leading-snug text-muted">{node.detail}</p>
                 </div>

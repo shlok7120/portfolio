@@ -28,7 +28,7 @@ export const fleetCreditTracker: Project = {
     "The ML dependencies total 372 MB against Vercel's 250 MB function limit, so that service runs on its own host.",
   ],
   pipeline: {
-    title: "How the car is built",
+    title: "How it is built",
     note: "Each service uses the language best suited to its job, and the API keeps working without the ML service.",
     stages: [
       [{ label: "React 19 frontend", detail: "Admin, fleet manager and attendant screens" }],

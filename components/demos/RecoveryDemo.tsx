@@ -28,7 +28,7 @@ export function RecoveryDemo() {
             type="button"
             aria-pressed={selected === index}
             onClick={() => setSelected(index)}
-            className="border border-line px-3 py-2 text-left text-sm hover:border-lime aria-pressed:border-lime"
+            className="border border-line px-3 py-2 text-left text-sm hover:border-accent aria-pressed:border-accent"
           >
             {label}
           </button>

@@ -20,9 +20,9 @@ export function CompareSlider({ comparison }: { comparison: Comparison }) {
           className="absolute inset-0 w-full"
           style={{ clipPath: `inset(0 0 0 ${position}%)` }}
         />
-        <span aria-hidden className="absolute inset-y-0 w-0.5 bg-lime" style={{ left: `${position}%` }} />
-        <span className="absolute left-2 top-2 bg-carbon/85 px-2 py-1 font-mono text-xs">{beforeLabel}</span>
-        <span className="absolute right-2 top-2 bg-carbon/85 px-2 py-1 font-mono text-xs">{afterLabel}</span>
+        <span aria-hidden className="absolute inset-y-0 w-0.5 bg-accent" style={{ left: `${position}%` }} />
+        <span className="absolute left-2 top-2 bg-paper/85 px-2 py-1 font-mono text-xs">{beforeLabel}</span>
+        <span className="absolute right-2 top-2 bg-paper/85 px-2 py-1 font-mono text-xs">{afterLabel}</span>
         <input
           type="range"
           min={0}

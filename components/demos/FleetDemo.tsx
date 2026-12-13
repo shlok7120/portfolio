@@ -46,7 +46,7 @@ function Slider({
         max={max}
         value={value}
         onChange={(event) => onChange(Number(event.target.value))}
-        className="mt-1.5 w-full accent-[var(--color-lime)]"
+        className="mt-1.5 w-full accent-[var(--color-accent)]"
       />
     </label>
   );

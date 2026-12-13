@@ -26,7 +26,7 @@ export function BarChart({ chart }: { chart: Chart }) {
                 <div className="flex items-center gap-3">
                   <div className="min-w-0 flex-1">
                     <div
-                      className="h-3 min-w-1 rounded-r bg-lime/85 transition-colors group-hover:bg-lime"
+                      className="h-3 min-w-1 rounded-r bg-accent/85 transition-colors group-hover:bg-accent"
                       style={{ width: `${(row.value / max) * 100}%` }}
                     />
                   </div>

@@ -86,7 +86,7 @@ export function TimeWeaveDemo() {
         This really runs in your browser on a small sample timetable of {sessions.length} sessions. It&apos;s a
         simplified version of the project&apos;s solvers.
       </p>
-      <button type="button" onClick={race} className="btn-race mt-4">
+      <button type="button" onClick={race} className="btn mt-4">
         {runs ? "Race again" : "Start the race"}
       </button>
 
@@ -99,7 +99,7 @@ export function TimeWeaveDemo() {
             ].map(({ name, run }) => (
               <div key={name} className="border border-line p-3">
                 <dt className="font-mono text-xs text-muted">{name}</dt>
-                <dd className="font-display mt-1 text-3xl text-lime">{run.nodes.toLocaleString("en-IN")}</dd>
+                <dd className="font-display mt-1 text-3xl text-accent">{run.nodes.toLocaleString("en-IN")}</dd>
                 <dd className="font-mono text-xs text-muted">
                   options tried in {run.milliseconds.toFixed(1)} ms{run.solved ? "" : ", gave up"}
                 </dd>
@@ -128,7 +128,7 @@ export function TimeWeaveDemo() {
                           .filter(({ slot }) => slot?.time === dayIndex * periods + period)
                           .map(({ course, division }) => (
                             <span key={`${course}-${division}`} className="block">
-                              {course} <span className="text-lime">{division}</span>
+                              {course} <span className="text-accent">{division}</span>
                             </span>
                           ))}
                       </td>
